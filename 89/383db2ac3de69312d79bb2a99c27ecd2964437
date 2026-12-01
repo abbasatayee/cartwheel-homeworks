@@ -1,0 +1,34 @@
+agent/tools.py
+  s_54deda2fa59765::t_7ba36eb3a801d5 292-328
+  s_54deda2fa59765::t_3703b76512c5b3 31-33
+  s_54deda2fa59765::t_687297087029a9 21
+  s_54deda2fa59765::t_32acb20b379f6f 59-72
+  s_54deda2fa59765::t_96deb23dbe4b83 114-152
+  s_54deda2fa59765::t_6bf311907e8b44 177-195
+  s_54deda2fa59765::t_ac6e1ad32f0ed8 240-258
+agent/agent.py
+  h_bb543a3a46b1b6 75-80
+.gitignore
+  h_bb543a3a46b1b6 22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "89383db2ac3de69312d79bb2a99c27ecd2964437",
+  "prompts": {},
+  "humans": {
+    "h_bb543a3a46b1b6": {
+      "author": "abbasatayee <abbas.ataie.montazer@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_54deda2fa59765": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "537c7221-17a2-4e7a-bb22-af4836619f05",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "abbasatayee <abbas.ataie.montazer@gmail.com>"
+    }
+  }
+}
