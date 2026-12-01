@@ -1,0 +1,30 @@
+observability/instrument.py
+  s_3188b74622baa8::t_7b26f7d01fe12a 125-129
+  s_3188b74622baa8::t_99c76bfaf78879 153-158
+tests/test_observability.py
+  s_3188b74622baa8::t_f2c3f56db151eb 1-28
+server/app.py
+  s_3188b74622baa8::t_9ebfa2ad79047c 126-147
+  s_3188b74622baa8::t_b8493aa9bf8bda 181-210
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "716e7fabeb5fe91c8a04e923650fc61aee7c319b",
+  "prompts": {},
+  "humans": {
+    "h_bb543a3a46b1b6": {
+      "author": "abbasatayee <abbas.ataie.montazer@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_3188b74622baa8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "cb012e04-552b-44b7-9e60-37f8dbbe3ee9",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "abbasatayee <abbas.ataie.montazer@gmail.com>"
+    }
+  }
+}
